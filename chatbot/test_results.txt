@@ -1,0 +1,192 @@
+FINANCIAL DATA ANALYSIS CHATBOT
+TESTING DOCUMENT
+
+Project: BCG Forage - Financial Data Analysis
+Language: Python
+Libraries: Pandas, Scikit-learn
+Dataset: financial_analysis.csv
+
+========================================
+1. FINANCIAL DATA RETRIEVAL
+========================================
+
+Test Case 1:
+Question: What was Microsoft's revenue in 2025?
+
+Expected Result:
+Retrieve Microsoft's 2025 total revenue.
+
+Status: Pending
+
+Test Case 2:
+Question: What was Apple's net income in 2024?
+
+Expected Result:
+Retrieve Apple's 2024 net income.
+
+Status: Pending
+
+Test Case 3:
+Question: What were Tesla's total assets in 2025?
+
+Expected Result:
+Retrieve Tesla's 2025 total assets.
+
+Status: Pending
+
+
+========================================
+2. HISTORICAL FINANCIAL ANALYSIS
+========================================
+
+Test Case 4:
+Question: Compare Microsoft's revenue in 2023 and 2025.
+
+Expected Result:
+Display both values, absolute change, percentage change, and trend.
+
+Status: Pending
+
+Test Case 5:
+Question: Compare Apple's net income in 2023 and 2024.
+
+Expected Result:
+Display historical financial comparison.
+
+Status: Pending
+
+
+========================================
+3. COMPANY COMPARISON
+========================================
+
+Test Case 6:
+Question: Compare Microsoft and Apple revenue in 2025.
+
+Expected Result:
+Display both company values and identify the higher value.
+
+Status: Pending
+
+Test Case 7:
+Question: Compare Tesla and Microsoft net income in 2024.
+
+Expected Result:
+Display company comparison.
+
+Status: Pending
+
+
+========================================
+4. FUTURE FINANCIAL PREDICTION
+========================================
+
+Test Case 8:
+Question: Predict Microsoft's revenue for 2027.
+
+Expected Result:
+Generate an experimental estimate using Linear Regression.
+
+Status: Pending
+
+Test Case 9:
+Question: Forecast Apple's net income for 2026.
+
+Expected Result:
+Generate an experimental estimate.
+
+Status: Pending
+
+Test Case 10:
+Question: Estimate Tesla's revenue for 2027.
+
+Expected Result:
+Generate an experimental estimate.
+
+Status: Pending
+
+
+========================================
+5. CONVERSATION MEMORY
+========================================
+
+Test Case 11:
+
+Question 1:
+What was Microsoft's revenue in 2025?
+
+Question 2:
+What about 2024?
+
+Expected Result:
+The chatbot should retain the company and metric.
+
+Status: Pending
+
+
+========================================
+6. ERROR HANDLING
+========================================
+
+Test Case 12:
+Question: What was Google's revenue in 2025?
+
+Expected Result:
+Ask the user to mention a supported company.
+
+Status: Pending
+
+Test Case 13:
+Question: What was Microsoft's revenue in 2027?
+
+Expected Result:
+Inform the user that actual historical data is unavailable.
+
+Status: Pending
+
+
+========================================
+7. COMMAND TESTING
+========================================
+
+Test Case 14:
+Command: help
+
+Expected Result:
+Display available chatbot commands.
+
+Status: Pending
+
+Test Case 15:
+Command: reset
+
+Expected Result:
+Clear conversation memory.
+
+Status: Pending
+
+Test Case 16:
+Command: exit
+
+Expected Result:
+Close chatbot successfully.
+
+Status: Pending
+
+
+========================================
+TEST SUMMARY
+========================================
+
+Total Test Cases: 16
+Passed: Not Verified
+Failed: Not Verified
+Pending: 16
+
+Note:
+Test statuses must be updated after executing
+the corresponding test cases.
+
+Future predictions are experimental estimates
+and are not verified financial forecasts.
+========================================
